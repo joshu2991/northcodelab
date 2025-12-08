@@ -31,12 +31,15 @@ export function Analytics() {
         strategy="afterInteractive"
         dangerouslySetInnerHTML={{
           __html: `
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', '${gaId}', {
-              page_path: window.location.pathname,
-            });
+            (function() {
+              if (typeof window === 'undefined') return;
+              window.dataLayer = window.dataLayer || [];
+              function gtag(){dataLayer.push(arguments);}
+              gtag('js', new Date());
+              gtag('config', '${gaId}', {
+                page_path: window.location ? window.location.pathname : '${pathname}',
+              });
+            })();
           `,
         }}
       />
@@ -50,7 +53,7 @@ export function Analytics() {
           // Ensure gtag is properly initialized after script loads
           if (typeof window !== 'undefined' && window.gtag && gaId) {
             window.gtag('config', gaId, {
-              page_path: window.location.pathname,
+              page_path: pathname,
             })
           }
         }}

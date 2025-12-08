@@ -64,7 +64,7 @@ export function ResumeViewer() {
         >
           <div className="w-full" style={{ minHeight: '80vh' }}>
             <iframe
-              src={`${typeof window !== 'undefined' ? window.location.origin : ''}/api/resume#toolbar=1&navpanes=1&scrollbar=1`}
+              src={`${typeof window !== 'undefined' && window.location ? window.location.origin : ''}/api/resume#toolbar=1&navpanes=1&scrollbar=1`}
               className="w-full h-[80vh] rounded-lg border-0"
               title="Resume PDF Viewer"
               style={{ border: '1px solid rgba(255, 255, 255, 0.1)' }}

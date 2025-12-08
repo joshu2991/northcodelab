@@ -74,7 +74,9 @@ export function ContactSection() {
 
       if (response.ok) {
         // Redirect to thank you page
-        window.location.href = '/thank-you'
+        if (typeof window !== 'undefined' && window.location) {
+          window.location.href = '/thank-you'
+        }
       } else {
         const data = await response.json()
         setError(data.error || 'Failed to send message')

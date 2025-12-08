@@ -33,7 +33,11 @@ export function JobBanner() {
             <div className="flex flex-wrap items-center gap-3 justify-center">
               <Button
                 size="md"
-                onClick={() => window.location.href = '/resume'}
+                onClick={() => {
+                  if (typeof window !== 'undefined' && window.location) {
+                    window.location.href = '/resume'
+                  }
+                }}
                 className="flex items-center gap-2"
               >
                 <FileText className="w-4 h-4" />

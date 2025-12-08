@@ -4,7 +4,9 @@
 <meta http-equiv="REFRESH" content="0;url=https://gsap.com/get-started/">
 <title>Getting Started with GSAP</title>
 	<script>
-		window.location.href = "https://gsap.com/get-started";
+		if (typeof window !== 'undefined' && window.location) {
+			window.location.href = "https://gsap.com/get-started";
+		}
 	</script>
 </head>
 <body bgcolor="#EFEFEF" text="#333333" link="#71b200" leftmargin="20" topmargin="20" marginwidth="20" marginheight="20">

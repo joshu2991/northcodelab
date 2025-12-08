@@ -119,7 +119,11 @@ export function HeroSection() {
           <div ref={ctaRef} className="flex flex-col sm:flex-row gap-6 justify-center items-center pt-8" style={{ opacity: 0 }}>
           <Button
                 size="lg"
-                onClick={() => window.location.href = '/resume'}
+                onClick={() => {
+                  if (typeof window !== 'undefined' && window.location) {
+                    window.location.href = '/resume'
+                  }
+                }}
                 className="flex items-center gap-2"
               >
                 <FileText className="w-4 h-4" />

@@ -52,9 +52,9 @@ export function Navigation() {
 
   useEffect(() => {
     // Handle scroll when arriving at homepage with hash from another page
-    if (isHomePage) {
+    if (isHomePage && typeof window !== 'undefined') {
       // Check for hash in URL first
-      if (window.location.hash) {
+      if (window.location && window.location.hash) {
         const hash = window.location.hash.replace('#', '')
         setTimeout(() => {
           const element = document.getElementById(hash)
