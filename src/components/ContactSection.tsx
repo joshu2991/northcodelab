@@ -99,8 +99,8 @@ export function ContactSection() {
     {
       icon: Mail,
       title: 'Email',
-      value: 'hello@northcodelab.com',
-      href: 'mailto:hello@northcodelab.com',
+      value: 'jhtrueba1@gmail.com',
+      href: 'mailto:jhtrueba1@gmail.com',
       text: 'Direct contact preferred for job opportunities'
     },
     {

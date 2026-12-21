@@ -57,9 +57,9 @@ Sent from North Code Lab website contact form
 
     // Send email using SES
     const command = new SendEmailCommand({
-      Source: 'hello@northcodelab.com',
+      Source: 'jhtrueba1@gmail.com',
       Destination: {
-        ToAddresses: ['hello@northcodelab.com'],
+        ToAddresses: ['jhtrueba1@gmail.com'],
       },
       Message: {
         Subject: {

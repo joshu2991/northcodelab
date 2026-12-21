@@ -22,7 +22,7 @@ export function SEOContent({ section }: SEOContentProps) {
             "provider": {
               "@type": "Person",
               "name": "Jose Trueba",
-              "url": "https://northcodelab.com",
+              "url": "https://northcodelab.vercel.app",
               "jobTitle": "Full Stack Developer"
             },
             "serviceType": "Web Development",
@@ -46,7 +46,7 @@ export function SEOContent({ section }: SEOContentProps) {
                 "@type": "CreativeWork",
                 "name": "Baking Platform",
                 "description": "Online Classes & Community Hub - A scalable baking education platform with video conferencing and progress tracking",
-                "url": "https://baking.northcodelab.com",
+                "url": "https://baking.100.57.27.194.sslip.io",
                 "creator": {
                   "@type": "Person",
                   "name": "Jose Trueba",
@@ -59,7 +59,7 @@ export function SEOContent({ section }: SEOContentProps) {
                 "@type": "CreativeWork",
                 "name": "Care Platform",
                 "description": "Elderly Care & Health Management System with multi-role access and vital signs monitoring",
-                "url": "https://care.northcodelab.com",
+                "url": "https://care.100.57.27.194.sslip.io",
                 "creator": {
                   "@type": "Person",
                   "name": "Jose Trueba",
@@ -72,7 +72,7 @@ export function SEOContent({ section }: SEOContentProps) {
                 "@type": "CreativeWork",
                 "name": "Health Solutions",
                 "description": "Telemedicine & Patient Management Platform with AI-powered chatbot and automated marketing",
-                "url": "https://health.northcodelab.com",
+                "url": "https://health.100.57.27.194.sslip.io",
                 "creator": {
                   "@type": "Person",
                   "name": "Jose Trueba",
@@ -95,8 +95,8 @@ export function SEOContent({ section }: SEOContentProps) {
               "@type": "Person",
               "name": "Jose Trueba",
               "jobTitle": "Full Stack Developer",
-              "url": "https://northcodelab.com",
-              "email": "hello@northcodelab.com",
+              "url": "https://northcodelab.vercel.app",
+              "email": "jhtrueba1@gmail.com",
               "sameAs": [
                 "https://linkedin.com/in/josehumbertotrueba",
                 "https://github.com/joshu2991"

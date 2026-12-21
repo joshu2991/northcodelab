@@ -113,12 +113,12 @@ export function Footer() {
               <h4 className="text-lg font-semibold text-primary mb-4">Contact</h4>
               <div className="flex items-center gap-4">
                 <motion.a
-                  href="mailto:hello@northcodelab.com"
+                  href="mailto:jhtrueba1@gmail.com"
                   whileHover={{ scale: 1.15, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                   className="text-tertiary hover:text-primary transition-colors duration-200"
-                  aria-label="Email: hello@northcodelab.com"
-                  title="Email: hello@northcodelab.com"
+                  aria-label="Email: jhtrueba1@gmail.com"
+                  title="Email: jhtrueba1@gmail.com"
                 >
                   <FontAwesomeIcon icon={faEnvelope} className="footer-icon" />
                 </motion.a>

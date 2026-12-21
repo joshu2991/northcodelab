@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     'hire full stack developer',
     'software engineer remote',
   ],
-  authors: [{ name: 'Jose Trueba', url: 'https://northcodelab.com' }],
+  authors: [{ name: 'Jose Trueba', url: 'https://northcodelab.vercel.app' }],
   creator: 'Jose Trueba',
   publisher: 'Jose Trueba',
   formatDetection: {
@@ -38,14 +38,14 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://northcodelab.com'),
+  metadataBase: new URL('https://northcodelab.vercel.app'),
   alternates: {
     canonical: '/',
   },
   openGraph: {
     type: 'profile',
     locale: 'en_CA',
-    url: 'https://northcodelab.com',
+    url: 'https://northcodelab.vercel.app',
     siteName: 'Jose Trueba - Portfolio',
     title: 'Jose Trueba - Full Stack Developer | Orizaba, Veracruz, Mexico',
     description: 'Full Stack Developer based in Orizaba, Mexico, seeking remote opportunities. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
@@ -110,13 +110,13 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://northcodelab.com/#person",
+        "@id": "https://northcodelab.vercel.app/#person",
         "name": "Jose Trueba",
         "jobTitle": "Full Stack Developer",
-        "url": "https://northcodelab.com",
-        "image": "https://northcodelab.com/logo/logo_slogan_white.png",
+        "url": "https://northcodelab.vercel.app",
+        "image": "https://northcodelab.vercel.app/logo/logo_slogan_white.png",
         "description": "Full Stack Developer with 5+ years of experience building scalable web platforms. Based in Orizaba, Veracruz, Mexico, seeking remote full-time, contract, and freelance opportunities.",
-        "email": "hello@northcodelab.com",
+        "email": "jhtrueba1@gmail.com",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Orizaba",
@@ -156,12 +156,12 @@ export default function RootLayout({
       },
       {
         "@type": "Organization",
-        "@id": "https://northcodelab.com/#organization",
+        "@id": "https://northcodelab.vercel.app/#organization",
         "name": "Jose Trueba - Portfolio",
-        "url": "https://northcodelab.com",
+        "url": "https://northcodelab.vercel.app",
         "logo": {
           "@type": "ImageObject",
-          "url": "https://northcodelab.com/logo/logo_slogan_white.png",
+          "url": "https://northcodelab.vercel.app/logo/logo_slogan_white.png",
           "width": 600,
           "height": 120
         }

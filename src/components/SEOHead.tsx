@@ -16,8 +16,8 @@ export function SEOHead({
   title = 'Jose Trueba - Full Stack Developer | Orizaba, Veracruz, Mexico',
   description = 'Full Stack Developer based in Orizaba, Mexico, seeking remote opportunities. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
   keywords = 'Jose Trueba, Full Stack Developer remote Mexico, Laravel developer remote, React developer remote, hire full stack developer, software engineer remote',
-  canonicalUrl = 'https://northcodelab.com',
-  ogImage = 'https://northcodelab.com/og-image.png',
+  canonicalUrl = 'https://northcodelab.vercel.app',
+  ogImage = 'https://northcodelab.vercel.app/og-image.png',
   ogType = 'profile',
   twitterCard = 'summary_large_image',
   noindex = false,
@@ -28,13 +28,13 @@ export function SEOHead({
     "@graph": [
       {
         "@type": "Person",
-        "@id": "https://northcodelab.com/#person",
+        "@id": "https://northcodelab.vercel.app/#person",
         "name": "Jose Trueba",
         "jobTitle": "Full Stack Developer",
-        "url": "https://northcodelab.com",
-        "image": "https://northcodelab.com/logo/logo_slogan_white.png",
+        "url": "https://northcodelab.vercel.app",
+        "image": "https://northcodelab.vercel.app/logo/logo_slogan_white.png",
         "description": "Full Stack Developer with 5+ years of experience building scalable web platforms. Based in Orizaba, Veracruz, Mexico, seeking remote full-time, contract, and freelance opportunities.",
-        "email": "hello@northcodelab.com",
+        "email": "jhtrueba1@gmail.com",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Orizaba",
@@ -74,12 +74,12 @@ export function SEOHead({
       },
       {
         "@type": "WebSite",
-        "@id": "https://northcodelab.com/#website",
-        "url": "https://northcodelab.com",
+        "@id": "https://northcodelab.vercel.app/#website",
+        "url": "https://northcodelab.vercel.app",
         "name": "Jose Trueba - Portfolio",
         "description": "Portfolio website showcasing Full Stack Developer skills and projects",
         "publisher": {
-          "@id": "https://northcodelab.com/#person"
+          "@id": "https://northcodelab.vercel.app/#person"
         }
       }
     ]
