@@ -92,7 +92,7 @@ export function AboutSection() {
           >
             Full Stack Developer with 5+ years of experience building scalable web platforms across Canada, Mexico, and Europe.
             <br /><br />
-            Currently seeking full-time opportunities in Vancouver to work with teams that value:
+            Currently seeking remote opportunities (full-time, contract, or freelance) to work with teams that value:
           </motion.p>
 
           <motion.div
@@ -113,7 +113,7 @@ export function AboutSection() {
             transition={{ duration: 0.8, delay: 0.6 }}
             className="text-lg text-tertiary max-w-3xl mx-auto leading-relaxed mb-8"
           >
-            I&apos;m authorized to work in Canada until August 2026 and available to start immediately.
+            Based in Orizaba, Veracruz, Mexico (UTC-6), with full overlap with US and Canadian business hours, and available to start immediately.
           </motion.p>
 
           

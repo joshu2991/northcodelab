@@ -90,7 +90,7 @@ export function SEOContent({ section }: SEOContentProps) {
             "@context": "https://schema.org",
             "@type": "ContactPage",
             "name": "Contact Jose Trueba",
-            "description": "Get in touch with Jose Trueba, Full Stack Developer seeking opportunities in Vancouver, Canada",
+            "description": "Get in touch with Jose Trueba, Full Stack Developer based in Orizaba, Mexico, seeking remote opportunities",
             "mainEntity": {
               "@type": "Person",
               "name": "Jose Trueba",
@@ -103,9 +103,9 @@ export function SEOContent({ section }: SEOContentProps) {
               ],
               "address": {
                 "@type": "PostalAddress",
-                "addressLocality": "Vancouver",
-                "addressRegion": "BC",
-                "addressCountry": "CA"
+                "addressLocality": "Orizaba",
+                "addressRegion": "Veracruz",
+                "addressCountry": "MX"
               }
             }
           }
@@ -139,9 +139,9 @@ export function SEOContent({ section }: SEOContentProps) {
 export function SEOKeywords() {
   return (
     <div className="sr-only" aria-hidden="true">
-      <h2>Jose Trueba - Full Stack Developer Portfolio in Vancouver, BC</h2>
+      <h2>Jose Trueba - Full Stack Developer Portfolio in Orizaba, Veracruz, Mexico</h2>
       <p>
-        Jose Trueba is a Full Stack Developer with 5+ years of experience seeking full-time opportunities in Vancouver, BC. 
+        Jose Trueba is a Full Stack Developer with 5+ years of experience seeking remote opportunities from Orizaba, Veracruz, Mexico. 
         Specializes in Laravel, React, Next.js, AWS, and database optimization. Expert in building scalable web platforms, 
         reducing SQL query times by 92%, integrating payment systems, and leading development teams.
       </p>
@@ -166,8 +166,8 @@ export function SEOKeywords() {
       </ul>
       <h3>Location and Availability</h3>
       <p>
-        Based in Vancouver, British Columbia, Canada. Work permit valid until August 2026. 
-        Available for immediate start. Seeking full-time Full Stack Developer positions in Vancouver or remote within Canada.
+        Based in Orizaba, Veracruz, Mexico (UTC-6). 
+        Available for immediate start. Seeking remote Full Stack Developer positions: full-time, contract, or freelance.
       </p>
     </div>
   )

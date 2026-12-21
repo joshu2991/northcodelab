@@ -18,17 +18,17 @@ const spaceGrotesk = Space_Grotesk({
 
 export const metadata: Metadata = {
   title: {
-    default: 'Jose Trueba - Full Stack Developer | Vancouver, BC',
+    default: 'Jose Trueba - Full Stack Developer | Orizaba, Veracruz, Mexico',
     template: '%s | Jose Trueba'
   },
-  description: 'Full Stack Developer seeking opportunities in Vancouver. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
+  description: 'Full Stack Developer based in Orizaba, Mexico, seeking remote opportunities. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
   keywords: [
     'Jose Trueba',
-    'Full Stack Developer Vancouver',
-    'Laravel developer Vancouver',
-    'React developer Vancouver',
+    'Full Stack Developer remote Mexico',
+    'Laravel developer remote',
+    'React developer remote',
     'hire full stack developer',
-    'software engineer Vancouver',
+    'software engineer remote',
   ],
   authors: [{ name: 'Jose Trueba', url: 'https://northcodelab.com' }],
   creator: 'Jose Trueba',
@@ -47,8 +47,8 @@ export const metadata: Metadata = {
     locale: 'en_CA',
     url: 'https://northcodelab.com',
     siteName: 'Jose Trueba - Portfolio',
-    title: 'Jose Trueba - Full Stack Developer | Vancouver, BC',
-    description: 'Full Stack Developer seeking opportunities in Vancouver. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
+    title: 'Jose Trueba - Full Stack Developer | Orizaba, Veracruz, Mexico',
+    description: 'Full Stack Developer based in Orizaba, Mexico, seeking remote opportunities. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
     images: [
       {
         url: '/og-image.png',
@@ -60,8 +60,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Jose Trueba - Full Stack Developer | Vancouver, BC',
-    description: 'Full Stack Developer seeking opportunities in Vancouver. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
+    title: 'Jose Trueba - Full Stack Developer | Orizaba, Veracruz, Mexico',
+    description: 'Full Stack Developer based in Orizaba, Mexico, seeking remote opportunities. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
     images: ['/og-image.png'],
   },
   robots: {
@@ -93,9 +93,9 @@ export const metadata: Metadata = {
   category: 'technology',
   classification: 'Portfolio',
   other: {
-    'geo.region': 'CA-BC',
-    'geo.placename': 'Vancouver',
-    'geo.position': '49.2827;-123.1207',
+    'geo.region': 'MX-VER',
+    'geo.placename': 'Orizaba',
+    'geo.position': '18.8506;-97.0996',
     'ICBM': '49.2827, -123.1207',
   },
 }
@@ -115,13 +115,13 @@ export default function RootLayout({
         "jobTitle": "Full Stack Developer",
         "url": "https://northcodelab.com",
         "image": "https://northcodelab.com/logo/logo_slogan_white.png",
-        "description": "Full Stack Developer with 5+ years of experience building scalable web platforms. Seeking full-time opportunities in Vancouver, BC.",
+        "description": "Full Stack Developer with 5+ years of experience building scalable web platforms. Based in Orizaba, Veracruz, Mexico, seeking remote full-time, contract, and freelance opportunities.",
         "email": "hello@northcodelab.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Vancouver",
-          "addressRegion": "BC",
-          "addressCountry": "CA"
+          "addressLocality": "Orizaba",
+          "addressRegion": "Veracruz",
+          "addressCountry": "MX"
         },
         "sameAs": [
           "https://linkedin.com/in/josehumbertotrueba",
@@ -146,9 +146,9 @@ export default function RootLayout({
             "@type": "Place",
             "address": {
               "@type": "PostalAddress",
-              "addressLocality": "Vancouver",
-              "addressRegion": "BC",
-              "addressCountry": "CA"
+              "addressLocality": "Orizaba",
+              "addressRegion": "Veracruz",
+              "addressCountry": "MX"
             }
           },
           "employmentType": "FULL_TIME"

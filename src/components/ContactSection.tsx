@@ -106,7 +106,7 @@ export function ContactSection() {
     {
       icon: MapPin,
       title: 'Location',
-      value: 'Vancouver, Canada',
+      value: 'Orizaba, Veracruz, Mexico',
       href: 'https://maps.app.goo.gl/S6kqax6VNQprUTbR6',
       text: 'Open to remote, hybrid, or in-office roles'
     },
@@ -156,7 +156,7 @@ export function ContactSection() {
             <span className="text-gradient-blue">Together</span>
           </h2>
           <p className="text-xl md:text-2xl text-secondary max-w-3xl mx-auto leading-relaxed">
-          I&apos;m actively seeking full-time Full Stack Developer opportunities in Vancouver or remote positions within Canada.
+          I&apos;m actively seeking remote Full Stack Developer opportunities: full-time, contract, or freelance.
           </p>
         </motion.div>
 

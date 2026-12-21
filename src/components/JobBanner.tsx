@@ -21,11 +21,11 @@ export function JobBanner() {
               <div className="flex items-center justify-center md:justify-start gap-2 mb-3">
                 <span className="text-2xl">🔍</span>
                 <p className="text-lg md:text-xl font-semibold text-primary">
-                  Currently seeking full-time <span className="text-gradient-blue">Full Stack Developer</span> opportunities in Vancouver
+                  Currently seeking remote <span className="text-gradient-blue">Full Stack Developer</span> opportunities
                 </p>
               </div>
               <p className="text-sm md:text-base text-secondary">
-                Work permit valid until August 2026 | Available immediately
+                Based in Orizaba, Mexico (UTC-6) | Available immediately
               </p>
             </div>
 

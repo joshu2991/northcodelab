@@ -13,9 +13,9 @@ interface SEOHeadProps {
 }
 
 export function SEOHead({
-  title = 'Jose Trueba - Full Stack Developer | Vancouver, BC',
-  description = 'Full Stack Developer seeking opportunities in Vancouver. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
-  keywords = 'Jose Trueba, Full Stack Developer Vancouver, Laravel developer Vancouver, React developer Vancouver, hire full stack developer, software engineer Vancouver',
+  title = 'Jose Trueba - Full Stack Developer | Orizaba, Veracruz, Mexico',
+  description = 'Full Stack Developer based in Orizaba, Mexico, seeking remote opportunities. Expertise in Laravel, React, AWS. Reduced SQL queries by 92%, built payment systems, led dev teams.',
+  keywords = 'Jose Trueba, Full Stack Developer remote Mexico, Laravel developer remote, React developer remote, hire full stack developer, software engineer remote',
   canonicalUrl = 'https://northcodelab.com',
   ogImage = 'https://northcodelab.com/og-image.png',
   ogType = 'profile',
@@ -33,13 +33,13 @@ export function SEOHead({
         "jobTitle": "Full Stack Developer",
         "url": "https://northcodelab.com",
         "image": "https://northcodelab.com/logo/logo_slogan_white.png",
-        "description": "Full Stack Developer with 5+ years of experience building scalable web platforms. Seeking full-time opportunities in Vancouver, BC.",
+        "description": "Full Stack Developer with 5+ years of experience building scalable web platforms. Based in Orizaba, Veracruz, Mexico, seeking remote full-time, contract, and freelance opportunities.",
         "email": "hello@northcodelab.com",
         "address": {
           "@type": "PostalAddress",
-          "addressLocality": "Vancouver",
-          "addressRegion": "BC",
-          "addressCountry": "CA"
+          "addressLocality": "Orizaba",
+          "addressRegion": "Veracruz",
+          "addressCountry": "MX"
         },
         "sameAs": [
           "https://linkedin.com/in/josehumbertotrueba",
@@ -64,9 +64,9 @@ export function SEOHead({
             "@type": "Place",
             "address": {
               "@type": "PostalAddress",
-              "addressLocality": "Vancouver",
-              "addressRegion": "BC",
-              "addressCountry": "CA"
+              "addressLocality": "Orizaba",
+              "addressRegion": "Veracruz",
+              "addressCountry": "MX"
             }
           },
           "employmentType": "FULL_TIME"
@@ -129,9 +129,9 @@ export function SEOHead({
       
       {/* Language and Region */}
       <meta name="language" content="English" />
-      <meta name="geo.region" content="CA-BC" />
-      <meta name="geo.placename" content="Vancouver" />
-      <meta name="geo.position" content="49.2827;-123.1207" />
+      <meta name="geo.region" content="MX-VER" />
+      <meta name="geo.placename" content="Orizaba" />
+      <meta name="geo.position" content="18.8506;-97.0996" />
       <meta name="ICBM" content="49.2827, -123.1207" />
       
       {/* Structured Data */}

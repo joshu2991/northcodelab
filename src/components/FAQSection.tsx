@@ -29,8 +29,8 @@ export function FAQSection() {
       answer: "The e-commerce solutions include product catalog management, secure payment processing (Stripe, PayPal), inventory tracking, order management, customer accounts, shipping integration, tax calculation, and analytics. I also provide training on how to manage your online store."
     },
     {
-      question: "Do you work with businesses outside of Vancouver?",
-      answer: "Yes, I work with clients across Canada and internationally. While I'm based in Vancouver, I use modern collaboration tools and communication methods to work effectively with remote clients. I can accommodate different time zones and provide regular updates on project progress."
+      question: "Do you work with businesses outside of Mexico?",
+      answer: "Yes, I work remotely with clients in Canada, the United States, Mexico, and Latin America. Based in Orizaba, Veracruz (UTC-6), I overlap fully with US and Canadian business hours and provide regular updates on project progress."
     },
     {
       question: "What makes your web development services different?",

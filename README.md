@@ -1,6 +1,6 @@
 # Jose Trueba - Portfolio Website
 
-A modern, responsive portfolio website showcasing my work as a Full Stack Developer. This portfolio is designed to demonstrate my technical skills, projects, and experience while seeking full-time opportunities in Vancouver, BC.
+A modern, responsive portfolio website showcasing my work as a Full Stack Developer. This portfolio is designed to demonstrate my technical skills, projects, and experience while seeking remote opportunities from Orizaba, Veracruz, Mexico.
 
 ## 🚀 Features
 
@@ -131,4 +131,4 @@ This portfolio is created and maintained by Jose Trueba. All rights reserved.
 
 ---
 
-**Jose Trueba** - Full Stack Developer seeking opportunities in Vancouver, BC
+**Jose Trueba** - Full Stack Developer seeking remote opportunities

@@ -112,7 +112,7 @@ export function HeroSection() {
             style={{ opacity: 0 }}
           >
             Building scalable web platforms with Laravel, React, and AWS
-            Currently seeking full-time opportunities in Vancouver
+            Currently seeking remote Full Stack Developer opportunities
           </p>
 
           {/* CTA Buttons */}

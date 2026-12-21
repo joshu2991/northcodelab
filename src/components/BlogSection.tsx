@@ -111,7 +111,7 @@ export function BlogSection() {
           className="text-center mt-16"
         >
           <p className="text-lg text-secondary mb-6">
-            More articles coming soon. Follow my journey as I share insights from building real-world applications.
+            Insights from building real-world applications.
           </p>
         </motion.div>
       </div>
